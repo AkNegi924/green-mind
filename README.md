@@ -32,10 +32,11 @@ Recommended workflow:
 
 This folder is reserved for the greenhouse management part of the project. It currently contains only a `.gitkeep` placeholder so the folder appears on GitHub.
 
-You can read the paper at: https://ieeexplore.ieee.org/document/11700644
-
 ## Notes
 
 - Model artifacts in `saved_models/` are intentionally ignored because they are generated files and may not be portable across Python or library versions.
 - Local virtual environments such as `myenv/`, `.venv/`, and `venv/` are not tracked.
 - Co-author access can be added later from the GitHub repository settings.
+
+
+You can read the paper at: https://ieeexplore.ieee.org/document/11700644
