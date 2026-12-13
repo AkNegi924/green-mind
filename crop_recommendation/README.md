@@ -1,5 +1,8 @@
 # GreenMind - Intelligent Crop Recommendation System
 
+<img width="1201" height="891" alt="cropRecommendation" src="https://github.com/user-attachments/assets/65019fcf-02bd-4467-832f-bdf881ce7852" />
+<img width="1763" height="2326" alt="UI" src="https://github.com/user-attachments/assets/c4e0b733-1f52-4873-99d5-3342b3342e87" />
+
 GreenMind is a machine learning web application that recommends the most suitable crop based on soil nutrients and climate conditions. It uses a trained crop classification pipeline, compares multiple ML models, and exposes both a Flask web interface and JSON API endpoints for prediction, model metadata, and explainability.
 
 ## Features
